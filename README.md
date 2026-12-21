@@ -139,3 +139,7 @@ Version	Changes
 V1	Die, Dice and ScrCard classes, exceptions, and a scoring test driver
 V2	Player hierarchy (AbsPlyr → Player → Human) and Game: full human-only games
 V3 (final)	Cpu player, binary records, Top 10, statistics with Stats<T>, CSV export, self-test, Doxygen docs
+
+
+
+[![Architecture diagram of c3cr/project-2-yahtzee-version-2](https://gitdiagram.com/c3cr/project-2-yahtzee-version-2/diagram.png)](https://gitdiagram.com/c3cr/project-2-yahtzee-version-2?utm_source=readme&utm_medium=picture)
